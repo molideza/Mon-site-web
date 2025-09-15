@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relinko - Connectez vos opportunités</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">Relinko</h1>
+            <nav>
+                <a href="#accueil">Accueil</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h2>Reliez vos talents, développez votre réseau !</h2>
+            <p>Relinko vous aide à connecter vos compétences et à trouver de nouveaux clients. 
+                Boostez votre activité et atteignez de nouveaux sommets avec notre plateforme innovante.
+            </p>
+            <a href="#contact" class="btn">Demander un devis gratuit</a>
+        </div>
+    </section>
+    <section id="services">
+        <div class="container">
+            <h2>Nos Services</h2>
+            <div class="services-list">
+                <div class="service-card">
+                    <h3>Création de site web</h3>
+                    <p>Un site professionnel, moderne et responsive pour présenter votre activité et attirer de nouveaux clients.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Stratégie digitale</h3>
+                    <p>Conseils et accompagnement pour booster votre visibilité en ligne et générer plus de prospects.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Gestion de réseaux sociaux</h3>
+                    <p>Développez votre communauté et engagez vos clients avec des publications percutantes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <form id="contactForm">
+                <input type="text" name="name" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <textarea name="message" placeholder="Votre message" required></textarea>
+                <button type="submit" class="btn">Envoyer</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Relinko. Tous droits réservés.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
